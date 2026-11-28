@@ -11,5 +11,5 @@ Technical Documents
 - [Security Plan](../security/README.md)
 - [Development Roadmap](../roadmap/README.md)
 - [Smart Contracts](../contracts/README.md)
-
+- [Tokenomics](tokenomics/README.md)
 Status: Planning Phase

@@ -1,29 +1,44 @@
-# SIRUS CHAIN 👑
+SIRUS CHAIN – Blockchain Architecture
 
-### POWERING THE SIRUS ECOSYSTEM
+1. Overview
 
-SIRUS CHAIN is an EVM-compatible blockchain project designed to power the SIRUS ecosystem.
+SIRUS CHAIN is planned as an independent EVM-compatible blockchain designed to power the SIRUS ecosystem.
 
-## Core Technology
-- EVM Compatible
-- Proof of Stake (PoS)
+2. Core Technology
+
+- Blockchain Framework: Cosmos EVM (Proposed)
+- Virtual Machine: Ethereum Virtual Machine (EVM)
+- Consensus: Proof of Stake (PoS)
 - Native Coin: SIRUS
-- Chain ID: 77777 (Proposed)
 - Decimals: 18
-- Target Supply: 21 Million (Proposed)
-- Target Block Time: 2 Seconds
+- Chain ID: 77777 (Proposed)
 
-## Planned Features
+3. Network Design
+
+- Independent blockchain network
+- Validator-based block production
+- Secure transaction processing
+- EVM-compatible smart contracts
+- MetaMask compatibility
+
+4. Native Coin
+
+SIRUS is planned as the native coin for transaction fees, staking and ecosystem utility.
+
+5. Validators
+
+Validators are planned to secure the network, verify transactions and participate in consensus.
+
+6. Ecosystem
+
 - SIRUS Wallet
-- Block Explorer
-- Staking
+- Staking Platform
 - NFT Marketplace
 - Decentralized Exchange (DEX)
-- Smart Contracts
+- Smart Contract Applications
 
-## Development Status
-Early planning and research phase.
-Not yet deployed. No live network or native coin exists.
+7. Security
 
-## Vision
-To build a secure and accessible blockchain ecosystem.
+Network security, validator protection, smart contract testing and independent audits are planned before Mainnet launch.
+
+Status: Planning Phase

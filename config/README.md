@@ -1,14 +1,32 @@
-# SIRUS CHAIN Network Configuration
+SIRUS CHAIN – Network Configuration
 
-Network Name: SIRUS CHAIN
-Consensus: Proof of Stake
-Technology: Cosmos EVM
-Native Coin: SIRUS
-Symbol: SIRUS
-Decimals: 18
+1. Network Details
 
-Proposed Chain ID: 77777
-Target Block Time: 2 Seconds
-Target Supply: 21 Million
+- Network Name: SIRUS CHAIN
+- Blockchain Type: EVM-Compatible
+- Consensus Mechanism: Proof of Stake (PoS)
+- Blockchain Framework: Cosmos EVM (Proposed)
 
-Status: Proposed Configuration
+2. Native Coin
+
+- Coin Name: SIRUS
+- Symbol: SIRUS
+- Decimals: 18
+- Total Supply Target: 21 Million (Proposed)
+
+3. Network Parameters
+
+- Chain ID: 77777 (Proposed)
+- Target Block Time: 2 Seconds (Proposed)
+- Gas Fee: Paid in SIRUS (Planned)
+- Wallet Compatibility: MetaMask (Planned)
+
+4. Network Development
+
+- Local Testnet
+- Public Testnet
+- Validator Setup
+- RPC Endpoints
+- Block Explorer
+
+Status: Proposed Configuration – Not Yet Deployed

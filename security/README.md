@@ -1,25 +1,46 @@
-# SIRUS CHAIN Security Plan
+SIRUS CHAIN – Security Plan
 
-## Network Security
-- Validator Protection
-- Consensus Security
-- Network Monitoring
+1. Network Security
 
-## Smart Contract Security
-- Code Review
-- Automated Testing
-- Independent Security Audit
+- Secure blockchain architecture
+- Consensus protection
+- Network monitoring
+- Protection against malicious attacks
 
-## Wallet Security
-- Private Key Protection
-- Secure Transaction Signing
-- Wallet Safety Guidelines
+2. Validator Security
 
-## Bug Bounty
-- Responsible Vulnerability Disclosure
-- Bug Bounty Program (Future Plan)
+- Secure validator private keys
+- Reliable server infrastructure
+- Validator monitoring
+- Backup and recovery procedures
 
-## Development Rule
-Security testing must be completed before Mainnet Launch.
+3. Smart Contract Security
 
-Status: Planning Phase
+- Solidity code review
+- Automated testing
+- Security analysis
+- Independent smart contract audits
+
+4. Wallet Security
+
+- Secure private key storage
+- Safe transaction signing
+- Wallet security testing
+- User safety guidelines
+
+5. Testing
+
+- Local Testnet testing
+- Public Testnet testing
+- Network performance testing
+- Security vulnerability testing
+
+6. Mainnet Security
+
+Independent security audits and necessary testing will be completed before Mainnet launch.
+
+7. Responsible Disclosure
+
+A vulnerability reporting process is planned to help identify and fix security issues.
+
+Status: Security Planning Phase – Not Yet Audited

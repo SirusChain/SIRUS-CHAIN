@@ -4,7 +4,7 @@ Welcome to the technical documentation of SIRUS CHAIN.
 
 Technical Documents
 
-- "Blockchain Architecture" (../docs/architecture/README.md)
+- "Blockchain Architecture" (architecture/README.md)
 - "Network Configuration" (../config/README.md)
 - "Native Coin Design" (../config/README.md)
 - "Validator Design" (../validators/README.md)

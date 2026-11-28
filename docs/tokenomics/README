@@ -1,0 +1,49 @@
+SIRUS CHAIN – Tokenomics
+
+Basic Supply
+
+- Native Coin: SIRUS
+- Total Supply Target: 21,000,000 SIRUS
+- Maximum Supply: 21,000,000 SIRUS
+- Decimals: 18
+- Consensus: Proof of Stake (PoS)
+- Mining: No Mining Planned
+
+Proposed Coin Distribution
+
+Allocation| Percentage| Amount
+Founder| 15%| 3,150,000
+Validator & Staking Rewards| 25%| 5,250,000
+Ecosystem Development| 20%| 4,200,000
+Treasury| 15%| 3,150,000
+Community Rewards| 10%| 2,100,000
+Development & Security| 5%| 1,050,000
+DEX Liquidity| 10%| 2,100,000
+Total| 100%| 21,000,000
+
+Proposed Distribution Rules
+
+- Founder allocation: 15%, with a proposed 4-year vesting schedule and 1-year cliff.
+- Validator and staking rewards: distributed from the allocated reserve.
+- Proposed reward distribution period: 10 years, subject to economic analysis.
+- Treasury funds: reserved for ecosystem development and network operations.
+- Community rewards: allocated for community participation and ecosystem growth.
+- Development and security funds: reserved for technical development and security audits.
+- DEX liquidity: reserved for future decentralized exchange liquidity.
+
+Supply Policy
+
+- No Proof of Work mining is planned.
+- Maximum supply target is 21 million SIRUS.
+- No additional coin issuance is planned beyond the maximum supply.
+- Final minting, distribution, vesting and reward rules will be determined before Mainnet.
+
+Treasury Governance
+
+Treasury funds should be managed transparently using a dedicated wallet and appropriate multi-signature controls.
+
+Current Status
+
+Proposed Tokenomics – Not Yet Implemented.
+
+All allocations and economic rules are subject to technical, economic and security review before deployment.

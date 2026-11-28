@@ -1,12 +1,15 @@
-# SIRUS CHAIN Documentation
+SIRUS CHAIN – Technical Documents
 
-## Technical Documents
+Welcome to the technical documentation of SIRUS CHAIN.
 
-- Blockchain Architecture
-- Network Configuration
-- Native Coin Design
-- Validator Design
-- Security Plan
-- Development Roadmap
+Technical Documents
+
+- "Blockchain Architecture" (../docs/architecture/README.md)
+- "Network Configuration" (../config/README.md)
+- "Native Coin Design" (../config/README.md)
+- "Validator Design" (../validators/README.md)
+- "Security Plan" (../security/README.md)
+- "Development Roadmap" (../roadmap/README.md)
+- "Smart Contracts" (../contracts/README.md)
 
 Status: Planning Phase

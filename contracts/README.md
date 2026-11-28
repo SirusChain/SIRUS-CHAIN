@@ -1,24 +1,37 @@
-# SIRUS CHAIN Smart Contracts
+SIRUS CHAIN – Smart Contract Design
 
-Technology: EVM
-Programming Language: Solidity
+1. Overview
 
-Planned Contracts:
+SIRUS CHAIN is planned to support Ethereum-compatible smart contracts using the Ethereum Virtual Machine (EVM).
 
-- Native Coin Integration
+2. Development Technology
+
+- Programming Language: Solidity
+- Virtual Machine: EVM
+- Development Framework: Hardhat (Proposed)
+- Contract Libraries: OpenZeppelin (Proposed)
+
+3. Planned Smart Contracts
+
 - Token Contracts
 - NFT Contracts
 - Staking Contracts
-- DEX Contracts
+- Decentralized Exchange (DEX) Contracts
+- Ecosystem Application Contracts
 
-Development Tools:
-- Solidity
-- Hardhat
-- OpenZeppelin
+4. Native Coin Integration
 
-Security Requirements:
-- Contract Testing
+Smart contracts will be able to interact with the native SIRUS coin through supported blockchain interfaces.
+
+5. Testing
+
+- Local Development Testing
+- Testnet Deployment
+- Automated Contract Testing
 - Security Review
-- Independent Audit
 
-Status: Planning Phase
+6. Security
+
+All smart contracts must undergo code review, testing and appropriate independent security audits before Mainnet use.
+
+Status: Smart Contract Planning Phase – Not Yet Deployed

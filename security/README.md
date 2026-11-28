@@ -1,46 +1,104 @@
 SIRUS CHAIN – Security Plan
 
-1. Network Security
+1. Overview
+
+Security is a critical priority in the development of SIRUS CHAIN.
+
+The network will undergo security testing and independent reviews before Mainnet deployment.
+
+Status: Security Planning Phase – Not Yet Audited
+
+2. Network Security
+
+Planned security measures include:
 
 - Secure blockchain architecture
-- Consensus protection
-- Network monitoring
+- Consensus mechanism protection
+- Peer-to-peer network monitoring
 - Protection against malicious attacks
+- Network performance monitoring
+- Secure RPC infrastructure
 
-2. Validator Security
+3. Validator Security
 
-- Secure validator private keys
+Validator security measures will include:
+
+- Secure validator private key management
 - Reliable server infrastructure
-- Validator monitoring
+- Restricted server access
+- Validator uptime monitoring
 - Backup and recovery procedures
+- Protection against unauthorized access
 
-3. Smart Contract Security
+Validator private keys must never be published or shared.
 
-- Solidity code review
+4. Smart Contract Security
+
+Smart contract security procedures will include:
+
+- Solidity source code review
 - Automated testing
-- Security analysis
+- Static code analysis
+- Vulnerability assessment
 - Independent smart contract audits
+- Testing before production deployment
 
-4. Wallet Security
+5. Wallet Security
+
+Planned wallet security measures include:
 
 - Secure private key storage
 - Safe transaction signing
+- Protection against unauthorized access
 - Wallet security testing
 - User safety guidelines
 
-5. Testing
+6. Testing and Verification
 
-- Local Testnet testing
-- Public Testnet testing
-- Network performance testing
-- Security vulnerability testing
+The following testing stages are planned:
 
-6. Mainnet Security
+Local Testnet
 
-Independent security audits and necessary testing will be completed before Mainnet launch.
+- Basic network functionality
+- Transaction verification
+- Validator testing
 
-7. Responsible Disclosure
+Public Testnet
 
-A vulnerability reporting process is planned to help identify and fix security issues.
+- Network stability
+- Multiple validator testing
+- Wallet connectivity
+- RPC testing
 
-Status: Security Planning Phase – Not Yet Audited
+Security Testing
+
+- Vulnerability assessment
+- Consensus testing
+- Smart contract testing
+- Performance and stress testing
+
+7. Mainnet Security Requirements
+
+Before Mainnet launch, the project plans to complete:
+
+- Independent security audits
+- Network stability testing
+- Validator infrastructure testing
+- Smart contract security reviews
+- Critical vulnerability remediation
+
+Mainnet deployment should proceed only after critical security issues have been addressed.
+
+8. Responsible Disclosure
+
+A responsible vulnerability disclosure process is planned.
+
+Security researchers will be provided with a way to report vulnerabilities safely so that issues can be investigated and fixed.
+
+9. Security Status
+
+SIRUS CHAIN has not yet completed an independent security audit.
+
+All security procedures described here are planned and have not yet been fully implemented.
+
+SIRUS CHAIN – POWERING THE SIRUS ECOSYSTEM

@@ -2,7 +2,11 @@ SIRUS CHAIN – Blockchain Architecture
 
 1. Overview
 
-SIRUS CHAIN is planned as an independent EVM-compatible blockchain designed to power the SIRUS ecosystem.
+SIRUS CHAIN is a proposed independent EVM-compatible Proof of Stake blockchain designed to power the SIRUS ecosystem.
+
+The network aims to support decentralized applications, digital assets, staking, and smart contracts.
+
+Project Status: Planning Phase
 
 2. Core Technology
 
@@ -13,32 +17,76 @@ SIRUS CHAIN is planned as an independent EVM-compatible blockchain designed to p
 - Decimals: 18
 - Chain ID: 77777 (Proposed)
 
-3. Network Design
+Final technology choices will be validated during development.
 
-- Independent blockchain network
+3. Network Architecture
+
+The proposed network will include:
+
+- Independent blockchain infrastructure
 - Validator-based block production
-- Secure transaction processing
-- EVM-compatible smart contracts
-- MetaMask compatibility
+- Peer-to-peer communication
+- Transaction verification and execution
+- EVM-compatible smart contract support
+- RPC endpoints for wallet and application connectivity
 
 4. Native Coin
 
-SIRUS is planned as the native coin for transaction fees, staking and ecosystem utility.
+SIRUS is planned as the native coin of the network.
 
-5. Validators
+Its intended uses include:
 
-Validators are planned to secure the network, verify transactions and participate in consensus.
+- Transaction fees (Gas)
+- Validator staking
+- Network security
+- Ecosystem applications
+- Governance, if implemented
 
-6. Ecosystem
+5. Validators and Consensus
+
+Validators are expected to:
+
+- Participate in Proof of Stake consensus
+- Verify and process transactions
+- Propose and validate blocks
+- Help secure the network
+- Participate in network governance, if enabled
+
+Validator requirements and reward rules will be defined during testing.
+
+6. Wallet Compatibility
+
+The network is planned to support MetaMask through compatible RPC endpoints and EVM network configuration.
+
+A dedicated SIRUS Wallet may be developed in a future phase.
+
+7. Ecosystem Applications
+
+Planned ecosystem components include:
 
 - SIRUS Wallet
 - Staking Platform
 - NFT Marketplace
 - Decentralized Exchange (DEX)
 - Smart Contract Applications
+- Decentralized Finance (DeFi) services
 
-7. Security
+8. Security
 
-Network security, validator protection, smart contract testing and independent audits are planned before Mainnet launch.
+Security measures planned for development include:
 
-Status: Planning Phase
+- Validator security configuration
+- Network monitoring
+- Smart contract testing
+- RPC protection
+- Independent security audits before Mainnet launch
+
+9. Development Status
+
+SIRUS CHAIN is currently in the planning and research phase.
+
+No production blockchain network, mainnet validators, or native SIRUS coin has been deployed yet.
+
+All technical specifications are proposals until implementation and testing are completed.
+
+SIRUS CHAIN – POWERING THE SIRUS ECOSYSTEM
